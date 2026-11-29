@@ -1,3 +1,8 @@
+"""Train a user-level MLP to predict disposition changes in valence and arousal for Subtask 2B.
+Build features from text embeddings and numerical data using a frozen train-validation split.
+Evaluate predictions with Pearson correlation and save the model checkpoint, normalization statistics, and run metadata.
+"""
+
 from __future__ import annotations
 
 import argparse
