@@ -1,3 +1,8 @@
+"""Provide evaluation utilities for valence and arousal predictions, including regression metrics and user-aware data splits.
+Compute Subtask 1 correlations across evaluation slices and generate Subtask 2A sequence-model predictions.
+Save Subtask 2A predictions and aggregate and per-user evaluation metrics.
+"""
+
 from __future__ import annotations
 
 from pathlib import Path
