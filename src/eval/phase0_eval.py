@@ -1,3 +1,9 @@
+"""Evaluate baseline predictions against the phase-0 ground truth.
+
+Loads prediction and label files, computes the standard error metrics,
+and writes a summary for comparison across runs.
+"""
+
 from __future__ import annotations
 
 import argparse
