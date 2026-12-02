@@ -2,6 +2,7 @@
 
 Averages each validation user's first-half embeddings, pairs them with
 their mean valence and arousal, and writes one prediction row per user.
+Predictions are clipped to the valence and arousal bounds before writing.
 """
 
 from __future__ import annotations
