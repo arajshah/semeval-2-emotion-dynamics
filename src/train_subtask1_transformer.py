@@ -3,6 +3,7 @@
 Fine-tunes a Hugging Face transformer on the frozen seen-user split with
 mixed precision and a linear warmup schedule, saving checkpoints and run
 metadata for later prediction.
+Runs on the frozen seen-user split only; unseen users are held out for evaluation.
 """
 
 from __future__ import annotations
