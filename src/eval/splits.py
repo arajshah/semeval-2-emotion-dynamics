@@ -1,3 +1,9 @@
+"""Helpers for building the train and validation splits.
+
+Splits are made per user so no speaker appears in both train and
+validation, keeping the evaluation honest.
+"""
+
 from __future__ import annotations
 
 import argparse
