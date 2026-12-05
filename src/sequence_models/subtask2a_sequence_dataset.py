@@ -1,3 +1,6 @@
+"""Sequence datasets for Subtask 2A emotion change prediction.
+Builds per-user embedding sequences with previous-delta and state
+features, plus collation and dataloader helpers for training."""
 from __future__ import annotations
 
 from pathlib import Path
