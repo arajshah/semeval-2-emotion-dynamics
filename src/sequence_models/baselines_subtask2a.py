@@ -1,3 +1,6 @@
+"""Baselines for Subtask 2A emotion change prediction.
+Covers zero-change, mean-change, momentum, and linear previous-delta
+baselines, with delta metrics and an unseen-user train and validation split."""
 from __future__ import annotations
 
 from pathlib import Path
