@@ -1,3 +1,6 @@
+"""Sequence regressors for Subtask 2A emotion change prediction.
+Provides LSTM, transformer, and GRU models that predict valence and
+arousal change from sequences of text embeddings."""
 from __future__ import annotations
 
 import torch
