@@ -1,3 +1,6 @@
+"""Transformer regressor for Subtask 1 valence and arousal prediction.
+Wraps a pretrained encoder with a regression head, handles checkpoint
+saving and loading, and clips predictions to the valid score ranges."""
 from __future__ import annotations
 
 import json
