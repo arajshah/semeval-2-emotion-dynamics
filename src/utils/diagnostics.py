@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+"""Array and prediction-frame summaries for run diagnostics."""
+
 from typing import Dict, Tuple, Optional
 
 import numpy as np
