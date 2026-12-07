@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+"""Run metadata, provenance records, and artifact hashes."""
+
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Dict, Any
