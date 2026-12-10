@@ -1,5 +1,12 @@
 from __future__ import annotations
 
+"""Train the Subtask 2A sequence model on per-user emotion trajectories.
+
+Builds training and validation loaders from embedding sequences, runs
+deterministic training with anchor evaluation, and saves the best
+checkpoint with run metadata.
+"""
+
 import argparse
 import sys
 import random
