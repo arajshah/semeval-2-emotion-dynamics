@@ -1,5 +1,9 @@
 from __future__ import annotations
 
+"""Shared helpers for the verification gate.
+Defines check results and the verification context,
+plus the common dataset, split, and artifact checks."""
+
 from dataclasses import dataclass
 from pathlib import Path
 from typing import List, Optional, Dict, Any
