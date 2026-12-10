@@ -1,5 +1,9 @@
 from __future__ import annotations
 
+"""Seed helpers for reproducible runs.
+Sets the Python, NumPy, and Torch random seeds together
+so repeated runs see the same data order and model init."""
+
 import random
 
 import numpy as np
