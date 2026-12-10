@@ -1,5 +1,9 @@
 from __future__ import annotations
 
+"""Command-line entry point for the verification gate.
+Runs the shared and per-subtask checks in smoke or strict mode
+and exits nonzero when any check fails."""
+
 import argparse
 from pathlib import Path
 from typing import List
