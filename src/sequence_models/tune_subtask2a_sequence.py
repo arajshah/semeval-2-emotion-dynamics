@@ -1,5 +1,11 @@
 from __future__ import annotations
 
+"""Tune Subtask 2A sequence-model hyperparameters with a small grid search.
+
+Trains each candidate configuration, evaluates it on the validation split,
+and records the results in a comparison table for picking the best run.
+"""
+
 from pathlib import Path
 from typing import Dict, List
 
