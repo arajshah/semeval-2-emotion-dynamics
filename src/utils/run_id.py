@@ -1,5 +1,11 @@
 from __future__ import annotations
 
+"""Generate and validate run identifiers for training and evaluation runs.
+
+Builds timestamped run ids from a task tag, checks them against the
+allowed pattern, and resolves either an explicit id or a fresh one.
+"""
+
 import argparse
 import re
 from datetime import datetime
