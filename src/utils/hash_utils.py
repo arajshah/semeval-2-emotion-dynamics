@@ -1,5 +1,11 @@
 from __future__ import annotations
 
+"""Stable hashing helpers for run configs and artifacts.
+
+Serializes objects to canonical JSON so the same config always hashes to
+the same value, and hashes configs and files for provenance records.
+"""
+
 import hashlib
 import json
 from typing import Any
