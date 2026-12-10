@@ -1,5 +1,11 @@
 from __future__ import annotations
 
+"""Small helpers for reading the current git commit of the repo.
+
+Used to stamp run metadata with the exact code version that produced a
+result, falling back gracefully when git is unavailable.
+"""
+
 import re
 import subprocess
 from pathlib import Path
