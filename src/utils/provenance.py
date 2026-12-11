@@ -82,6 +82,7 @@ def merge_run_metadata(*, repo_root: Path, run_id: str, updates: Dict[str, objec
 
 
 def sha256_file(path: Path) -> str:
+    """Return the hex SHA-256 digest of the file at `path`, read in 1 MB chunks."""
     h = hashlib.sha256()
     with path.open("rb") as handle:
         for chunk in iter(lambda: handle.read(1024 * 1024), b""):
