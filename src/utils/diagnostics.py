@@ -9,6 +9,7 @@ import pandas as pd
 
 
 def _to_py(x):
+    """Convert a NumPy scalar to a plain Python value, passing other values through."""
     if isinstance(x, (np.integer, np.floating)):
         return x.item()
     return x
