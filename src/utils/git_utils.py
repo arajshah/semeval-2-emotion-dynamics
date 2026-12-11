@@ -15,6 +15,7 @@ _GIT_SHA = re.compile(r"^[0-9a-fA-F]{7,40}$")
 
 
 def get_git_commit(repo_root: Path) -> str:
+    """Return the current HEAD commit SHA, or "unknown" if git is unavailable."""
     try:
         proc = subprocess.run(
             ["git", "rev-parse", "HEAD"],
