@@ -13,6 +13,7 @@ import pandas as pd
 
 
 def _pick(df: pd.DataFrame, cols: list[str]) -> str:
+    """Return the first of `cols` present in `df`, or raise KeyError naming the columns tried."""
     for c in cols:
         if c in df.columns:
             return c
