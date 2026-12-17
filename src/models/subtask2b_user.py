@@ -72,6 +72,7 @@ def load_checkpoint(run_dir: Path) -> Tuple[Subtask2BUserMLP, Dict, Dict]:
         hidden_dims=tuple(config["hidden_dims"]),
         dropout=float(config["dropout"]),
     )
+    # Restore the weights on the CPU and put the model in evaluation mode.
     state = torch.load(model_path, map_location="cpu")
     model.load_state_dict(state)
     model.eval()
