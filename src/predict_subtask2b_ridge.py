@@ -2,6 +2,7 @@
 
 Loads the frozen unseen-user split and the saved model, then writes one
 prediction row per validation user to reports/preds/.
+Each output row includes true and predicted disposition changes for both dimensions.
 """
 
 from __future__ import annotations
