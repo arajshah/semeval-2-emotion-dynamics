@@ -60,6 +60,7 @@ class SimpleSequenceRegressor(nn.Module):
 class TransformerSequenceRegressor(nn.Module):
     """
     Transformer-based sequence regressor for predicting ΔV/ΔA from embedding sequences.
+    Mean-pools valid encoder outputs, excluding left padding when lengths are supplied.
 
     Inputs:
         - inputs:  (B, L, D) float tensor of embeddings (padded on the left)
