@@ -1,5 +1,6 @@
 """Evaluate global-mean, ridge regression, and random forest baselines for user-level disposition changes in Subtask 2B.
 Aggregate per-fold MAE and MSE for valence and arousal and save the comparison to a CSV file.
+The global-mean baseline computes its prediction from all user targets before splitting into folds.
 """
 
 from __future__ import annotations
