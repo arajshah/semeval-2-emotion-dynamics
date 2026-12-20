@@ -1,3 +1,4 @@
+"""Summarize finite values and prediction residuals, and report out-of-bounds fractions before and after clipping."""
 from __future__ import annotations
 
 """Array and prediction-frame summaries for run diagnostics."""
