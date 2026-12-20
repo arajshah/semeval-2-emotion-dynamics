@@ -1,6 +1,7 @@
 """Extract text embeddings for Subtasks 1, 2A, and 2B using pretrained encoders.
 Save embeddings with user and text identifiers in compressed NumPy files.
 Record extraction metadata for Subtasks 2A and 2B.
+Subtasks 2A and 2B use the first token of the final hidden state as the text embedding.
 """
 
 from __future__ import annotations
