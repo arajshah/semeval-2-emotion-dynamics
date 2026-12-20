@@ -1,3 +1,4 @@
+"""Run verification checks for all subtasks or a selected subtask and print the combined results."""
 from __future__ import annotations
 
 """Command-line entry point for the verification gate.
