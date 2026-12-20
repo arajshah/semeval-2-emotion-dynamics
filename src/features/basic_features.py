@@ -1,6 +1,7 @@
 """Compute basic numeric text features, including token and character counts, sentence punctuation counts, and standardized text lengths.
 Encode the word indicator when available and save the augmented Subtask 1 data as a Parquet file.
 Length standardization returns zeros when the standard deviation is zero or undefined.
+Feature extraction adds columns to a copy of the input DataFrame.
 """
 
 from __future__ import annotations
