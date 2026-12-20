@@ -1,6 +1,7 @@
 """Predict user-level disposition changes in valence and arousal for Subtask 2B.
 Load a trained checkpoint and user features to generate validation or forecast
 predictions, save them as Parquet files, and record run metadata.
+Forecast features use only group 1 rows to prevent data leakage.
 """
 
 from __future__ import annotations
