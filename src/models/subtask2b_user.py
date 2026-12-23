@@ -1,4 +1,5 @@
 """MLP regressor for Subtask 2B user-level valence and arousal prediction.
+The regressor uses layer normalization, GELU activations, and dropout in each hidden layer.
 Defines the three-layer model and helpers to save and load checkpoints
 with their config and normalization statistics."""
 from __future__ import annotations
