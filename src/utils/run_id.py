@@ -1,3 +1,4 @@
+"""Generate timestamped run identifiers with optional seed suffixes and validate supplied identifiers."""
 from __future__ import annotations
 
 """Generate and validate run identifiers for training and evaluation runs.
