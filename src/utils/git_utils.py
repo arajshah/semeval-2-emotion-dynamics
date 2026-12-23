@@ -1,3 +1,4 @@
+"""Read and validate the Git HEAD commit SHA, returning unknown when it cannot be resolved."""
 from __future__ import annotations
 
 """Small helpers for reading the current git commit of the repo.
