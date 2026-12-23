@@ -1,3 +1,4 @@
+"""Seed Python, NumPy, and Torch, including all available CUDA devices."""
 from __future__ import annotations
 
 """Seed helpers for reproducible runs.
