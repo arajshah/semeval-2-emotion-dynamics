@@ -1,3 +1,4 @@
+"""Define verification contexts and check results, with a helper to detect failed checks."""
 from __future__ import annotations
 
 from dataclasses import dataclass
