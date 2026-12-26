@@ -3,6 +3,7 @@
 Loads the frozen unseen-user split and the saved model, then writes one
 prediction row per validation user to reports/preds/.
 Each output row includes true and predicted disposition changes for both dimensions.
+The run ID selects the saved model when no model path is given.
 """
 
 from __future__ import annotations
