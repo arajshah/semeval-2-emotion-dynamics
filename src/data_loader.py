@@ -2,6 +2,7 @@
 
 Each loader returns normalized DataFrames with the expected columns,
 sorted by user and timestamp, with valence/arousal values sanity-checked.
+Loaders return DataFrames sorted by user and timestamp.
 """
 
 from pathlib import Path
