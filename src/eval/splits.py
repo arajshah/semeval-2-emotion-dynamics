@@ -2,6 +2,7 @@
 
 Splits are made per user so no speaker appears in both train and
 validation, keeping the evaluation honest.
+Generated splits are saved as JSON files.
 """
 
 from __future__ import annotations
