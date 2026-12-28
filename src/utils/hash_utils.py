@@ -1,4 +1,6 @@
-"""Serialize configuration objects deterministically and compute truncated SHA-256 digests."""
+"""Serialize configuration objects deterministically and compute truncated SHA-256 digests.
+Configuration hashes contain 16 hexadecimal characters.
+"""
 from __future__ import annotations
 
 """Stable hashing helpers for run configs and artifacts.
