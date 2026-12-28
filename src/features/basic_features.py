@@ -2,6 +2,7 @@
 Encode the word indicator when available and save the augmented Subtask 1 data as a Parquet file.
 Length standardization returns zeros when the standard deviation is zero or undefined.
 Feature extraction adds columns to a copy of the input DataFrame.
+Token counts use whitespace-separated text.
 """
 
 from __future__ import annotations
