@@ -1,4 +1,6 @@
-"""Seed Python, NumPy, and Torch, including all available CUDA devices."""
+"""Seed Python, NumPy, and Torch, including all available CUDA devices.
+CUDA seeding is conditional on CUDA availability.
+"""
 from __future__ import annotations
 
 """Seed helpers for reproducible runs.
