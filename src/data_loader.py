@@ -3,6 +3,7 @@
 Each loader returns normalized DataFrames with the expected columns,
 sorted by user and timestamp, with valence/arousal values sanity-checked.
 Loaders return DataFrames sorted by user and timestamp.
+Missing expected columns raise a ValueError.
 """
 
 from pathlib import Path
