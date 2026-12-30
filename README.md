@@ -63,6 +63,8 @@ Typical workflow:
 2) blend both forecasts
 3) write final submission CSV
 
+The blending command accepts separate weights for valence and arousal.
+
 ```bash
 # baseline/model forecast generation
 python -m src.predict_subtask2a --run_id <RUN_ID> ...
