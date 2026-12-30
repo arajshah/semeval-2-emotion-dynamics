@@ -3,6 +3,7 @@
 Combines a baseline forecast and a model forecast per user with per-dimension weights (alpha_valence, alpha_arousal), validates that each forecast has exactly one row per user, and writes the blended forecast as a parquet file.
 The blended output retains model-side anchor metadata when present.
 Each forecast must have exactly one row per user before blending.
+Both blending weights must be between zero and one, inclusive.
 """
 
 from __future__ import annotations
