@@ -3,6 +3,7 @@
 Covers Subtask 1 (global mean and TF-IDF + Ridge), Subtask 2A (zero
 state-change), and Subtask 2B (global mean disposition change).
 Baselines cover all three subtasks with simple reference models.
+Subtask 1 uses a shuffled 80/20 training and validation split.
 """
 
 from __future__ import annotations
