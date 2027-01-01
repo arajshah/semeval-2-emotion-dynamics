@@ -2,6 +2,7 @@
 
 Reads the forecast preds parquet for a run, merges run metadata, and
 writes the submission file, clipping predictions to bounds when asked.
+It validates unique user IDs and finite valence and arousal predictions.
 """
 
 from __future__ import annotations
