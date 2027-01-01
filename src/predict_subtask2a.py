@@ -2,6 +2,7 @@
 
 Loads a saved sequence-state model, runs it over the frozen validation
 split, and writes per-user valence/arousal forecasts for scoring.
+An optional baseline mode fits linear models using previous emotion changes.
 """
 
 from __future__ import annotations
