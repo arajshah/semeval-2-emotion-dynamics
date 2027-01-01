@@ -2,6 +2,7 @@
 
 Splits each user's texts into first and second halves, loads their
 embeddings, and merges both into the feature rows the ridge model trains on.
+Feature builders pool first-half embeddings and compute valence and arousal statistics.
 """
 
 from __future__ import annotations
