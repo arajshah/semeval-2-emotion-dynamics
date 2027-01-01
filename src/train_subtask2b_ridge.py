@@ -3,6 +3,7 @@
 Fits a ridge model on the frozen unseen-user training split and saves it
 with run metadata under models/subtask2b_user/runs/<run_id>/.
 The alpha argument sets the ridge regularization strength.
+The model predicts changes in valence and arousal using only group 1 training rows.
 """
 
 from __future__ import annotations
